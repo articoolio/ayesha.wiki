@@ -20,13 +20,13 @@ Grey: a mixture of black and white hairs. Variations of grey include: 'dapple gr
 
 Piebald: large patches of black and white. This is a horse coat colour that has different names in different areas of the world. This equine colour can also be called paint or pinto
 
-Skewbald: large patches of any other colour than black and white. This is another colour in a horse that has different names in different areas of the world. This equine color can also be called paint or pinto
+Skewbald: large patches of any other colour than black and white. This is another colour in a horse that has different names in different areas of the world. This equine color can also be called [paint or pinto](https://ezinearticles.com/?Horse-Color-Explained---Common-and-Uncommon-Colours-For-Horses-and-Ponies&id=4004766)
 
 Palomino: Golden yellow coat, (ideally the colour of a newly minted gold coin) with a white mane and tail. This one is my favourite pony color!
 
 Appaloosa: spotted coat mostly either brown spots on a white coat or white spots as a blanket on a brown coat. This is another horse color where the foal colour can be different at birth, and some are born with no appaloosa markings.
 
-Dun: mousey brown to golden yellow with black points, mane and tail.
+Dun: mousey brown to golden yellow with , mane and tail.
 
 Blue roan: white hairs through a mostly black or dark brown coat. The points are black.
 
