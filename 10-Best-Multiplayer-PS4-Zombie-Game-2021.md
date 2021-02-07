@@ -2,7 +2,7 @@ A self-quatantine period like now is the time where you can spend any time doing
 
 PS4 multiplayer games can be called the best games to play and have succeeded in becoming gamers’ favorites, because PS4 provides a very thrilling and adrenaline-stimulating adventure for its players. This is really needed for us in the midst of boredom cooped up at home like these days.
 
-When you play the game, you can forget for a moment your various obligations, for example, maybe your work and school affairs. It’s time for you to take a break and enjoy the 10 [Best Multiplayer PS4 Zombie Game](https://www.cleanwindowcleaning.co.uk/) below.
+When you play the game, you can forget for a moment your various obligations, for example, maybe your work and school affairs. It’s time for you to take a break and enjoy the 10 [Best Multiplayer PS4 Zombie Game](https://zurapedia.com/best-multiplayer-ps4-zombie-game/) below.
 
 1. Killing Floor 2
 2. Days Gone
